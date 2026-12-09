@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AvtoSale — Avtomobillar Katalogi</title>
+    <!-- Fayl nomini style.css qilib o'zgartirishni unutmang -->
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">Avto<span>Sale</span></a>
+            <nav>
+                <ul>
+                    <li><a href="#catalog">Katalog</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Orzuingizdagi avtomobilni toping</h1>
+            <p>Ishonchli, tekshirilgan va hamyonbop avtomobillar katalogi</p>
+        </div>
+    </section>
+
+    <main id="catalog" class="container">
+        <!-- Qidiruv va Filtrlash paneli -->
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Model nomini yozing (masalan: Malibu, Gentra)...">
+            <select id="brandFilter">
+                <option value="all">Barcha markalar</option>
+                <option value="Chevrolet">Chevrolet</option>
+                <option value="Kia">Kia</option>
+                <option value="Hyundai">Hyundai</option>
+                <option value="BYD">BYD</option>
+            </select>
+        </div>
+
+        <!-- Avtomobillar ro'yxati shu yerga JS orqali chiqadi -->
+        <div id="carGrid" class="car-grid"></div>
+    </main>
+
+    <!-- Batafsil ma'lumot oynasi (Modal) -->
+    <div id="carModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <div class="container">
+            <p>&copy; 2026 AvtoSale. Barcha huquqlar himoyalangan. Aloqa: +998 90 123 45 67</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
